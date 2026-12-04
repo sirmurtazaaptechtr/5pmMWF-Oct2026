@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - Form</title>
+</head>
+<body>
+    <h1>Sample HTML Form </h1>
+    <form action="">
+        <div>
+            <label for="fullName"><strong>Full Name: </strong></label>
+            <input type="text" name="full_name" id="fullName">
+        </div>
+        <br>
+        <div>
+            <label for="emailAddress"><strong>Email Address: </strong></label>
+            <input type="email" name="email_address" id="emailAddress">
+        </div>
+        <br>
+        <div>
+            <label for="phone"><strong>Phone Number: </strong></label>
+            <input type="tel" name="phone" id="phone">
+        </div>
+        <br>
+        <div>
+            <label for="dob"><strong>Date of Birth: </strong></label>
+            <input type="date" name="dob" id="dob">
+        </div>
+        <br>
+        <div>
+            <label for="genderGroup"><strong>Gender: </strong></label>
+            <span id="genderGroup">
+                <input type="radio" name="gender" id="genderFemale">
+                <label for="genderFemale">Male</label>
+
+                <input type="radio" name="gender" id="genderMale">
+                <label for="genderMale">Female</label>
+
+                <input type="radio" name="gender" id="genderOther">
+                <label for="genderOther">Others</label>
+            </span>
+        </div>
+        <br>
+        <div>
+            <label for="groupSports"><strong>Sports: </strong></label>
+            <span id="groupSports">
+                <input type="checkbox" name="cricket" id="cricket">
+                <label for="cricket">Cricket</label>
+                
+                <input type="checkbox" name="football" id="football">
+                <label for="football">Football</label>
+                
+                <input type="checkbox" name="hockey" id="hockey">
+                <label for="hockey">Hockey</label>                
+            </span>
+        </div>
+        <br>
+        <div>
+            <label for="campus"><strong>Campus: </strong></label>
+            <select name="campus" id="campus">
+                <option value="NULL">Select Campus</option>
+                <option value="TR">Tariq Road</option>
+                <option value="BHD">Bahadurabad</option>
+                <option value="GLS">Gulshan e Iqbal</option>
+                <option value="NK">North Karachi</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="address"><strong>Address: </strong></label>
+            <br>
+            <textarea name="address" id="address" cols="30" rows="10"></textarea>
+        </div>
+        <br>
+        <div>
+            <label for="uploadedImage"><strong>Upload Image: </strong></label>
+            <input type="file" name="uploaded_image" id="uploadedImage">
+        </div>
+        <br>
+        <div>
+            <input type="reset" value="Clear">
+            <input type="submit" value="Send">
+            <input type="button" value="Simple Button">
+        </div>        
+    </form>
+</body>
+</html>
