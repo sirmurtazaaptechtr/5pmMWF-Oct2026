@@ -1,0 +1,61 @@
+* {
+    font-family: cursive;
+}
+
+h1 {
+    border: 3px solid red;
+    background-color: black;
+    color: white;
+    padding: 16px 0px;
+}
+
+#p1 {
+    color: green;
+}
+
+.box {
+    border: 1px solid black;
+    margin: 16px 0px;
+    padding: 16px;
+}
+
+.box:hover {
+    background-color: lightgray;
+}
+
+div p {
+    color: blue;
+}
+
+#p5 {
+    color: red;
+}
+p::first-letter {
+    font-weight: bold;
+    font-size: xx-large;
+}
+/*
+ul li:first-child  {
+    color: green;
+}
+
+ul li:last-child {
+    color: red;
+}
+*/
+
+/* ul li:nth-child(even) {
+    color: brown;
+} */
+
+/* ul li:nth-child(odd) {
+    color: brown;
+} */
+
+ul li:nth-child(3n+3) {
+    color: brown;
+}
+
+input:focus {
+    background-color: aqua;
+}
