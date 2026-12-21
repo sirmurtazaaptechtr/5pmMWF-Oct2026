@@ -55,4 +55,4 @@ data = true;
 console.log(`${data} is ${typeof(data)}`);
 
 data = false;
-console.log(`${data} is ${typeof(data)}`);
+console.log(`${data} is ${typeof(data)}`);  
