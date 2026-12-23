@@ -1,3 +1,5 @@
+// 7. Object
+// A. Arrays
 let data = [17,5];
 
 console.log(data);
@@ -14,7 +16,7 @@ console.log(data[2]);
 console.log(data[3]);
 console.log(data[4]);
 
-
+// B. Object
 data = {name: "Mohib Ahmed", dob: "2007-May-01", gender: "male", isStudent: true, grade: 12};
 
 console.log(data);
@@ -81,4 +83,4 @@ console.log(`The number is ${number}`);
 
 // PRE decrement
 --number;// number = number - 1;
-console.log(`The number is ${number}`);
+console.log(`The number is ${number}`); 
