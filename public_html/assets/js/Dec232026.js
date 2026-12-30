@@ -84,4 +84,12 @@ console.log(age >= 18 && hasID);// true
 console.log(age < 13 || age > 60);// false
 console.log(!(age >= 18));// false
 
-// Conditional (Ternary) Operator  
+// Conditional (Ternary) Operator ?:
+let obt_marks = 18;
+let max_marks = 25;
+
+let percentage = obt_marks / max_marks * 100;
+
+let status = percentage >= 40.0 ? "Pass" : "Fail";
+
+document.write(`Marks: ${obt_marks} / ${max_marks}<br>Percentage: ${percentage.toFixed(1)}%<br>Status: ${status}`);
